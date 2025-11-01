@@ -1,0 +1,4 @@
+- [x] Add imageError ref in script setup
+- [x] Modify viewItem function to reset imageError
+- [x] Update img element in view modal to handle @error and conditional display
+- [x] Add N/A span for cases where image is null or fails to load
